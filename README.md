@@ -277,3 +277,5 @@ For issues or questions:
 **Happy Predicting! 🎯**
 
 For more information about the placement prediction model, refer to `student_employability_hybrid_ml.ipynb`
+#   s t u n d e n t - E m p l o y a b i l i t y  
+ 
