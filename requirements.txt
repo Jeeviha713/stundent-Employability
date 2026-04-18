@@ -1,0 +1,16 @@
+streamlit==1.33.0
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+joblib==1.4.2
+plotly==5.20.0
+pypdf==4.2.0
+
+# RAG (optional but used in your project)
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0
+
+# Torch (CPU version - very important to avoid your DLL error)
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
